@@ -6,7 +6,7 @@
 
 set -euo pipefail
 
-MAX_EDGE=5120
+MAX_EDGE=6144
 
 cd "$(dirname "$0")/../.."
 

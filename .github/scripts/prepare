@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Prepare one or more background stills for omarchy-themes-backgrounds.
-# Caps images to 5120px on the long edge (5K) using linear-light Lanczos3
+# Caps images to 6144px on the long edge (6K) using linear-light Lanczos3
 # downscaling for photographs and palette-preserving lossless WebP for
 # lossless low-color (<=256 colors) illustrations. Preserves alpha channels
 # and RGB ICC profiles (such as Display P3 or sRGB).
@@ -9,7 +9,7 @@
 
 set -euo pipefail
 
-MAX_EDGE=5120
+MAX_EDGE=6144
 MIN_PSNR=42.0
 
 (($# > 0)) || { echo "usage: .github/scripts/prepare <image> [image ...]" >&2; exit 1; }
@@ -120,7 +120,7 @@ for src in "$@"; do
   else
     # Photographs and gradients: downscale in linear light with Lanczos3,
     # encode with gamma-aware sharp YUV, and step quality from 85 to 90 until
-    # PSNR reaches at least 42 dB against the 5K linear-light reference.
+    # PSNR reaches at least 42 dB against the 6K linear-light reference.
     png_fmt="PNG24"
     (( has_alpha == 1 )) && png_fmt="PNG32"
     "${MAGICK[@]}" "$src" -auto-orient -colorspace RGB -filter Lanczos -resize "${MAX_EDGE}x${MAX_EDGE}>" -colorspace sRGB "${png_fmt}:$ref_png"
