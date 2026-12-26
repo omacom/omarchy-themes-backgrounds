@@ -31,6 +31,7 @@ else
 fi
 
 (( ${#files[@]} > 0 )) || { echo "no background files found" >&2; exit 1; }
+python3 .github/scripts/check-layout.py --names "${files[@]}"
 
 check_one() {
   local f=$1
@@ -40,8 +41,12 @@ check_one() {
   fi
 
   local base=${f##*/}
+  if [[ $base == backgrounds.toml || $base == *.svg ]]; then
+    python3 .github/scripts/check-layout.py "$f" "$MAX_EDGE"
+    return
+  fi
   if [[ $base != *.* ]]; then
-    echo "$f: missing file extension (allowed: webp, jpg, jpeg, png)" >&2
+    echo "$f: missing file extension (allowed: webp, jpg, jpeg, png, svg, backgrounds.toml)" >&2
     return 1
   fi
 
@@ -52,7 +57,7 @@ check_one() {
     jpg|jpeg) expected_fmt="JPEG" ;;
     png) expected_fmt="PNG" ;;
     *)
-      echo "$f: unsupported extension '.$ext' (allowed: webp, jpg, jpeg, png)" >&2
+      echo "$f: unsupported extension '.$ext' (allowed: webp, jpg, jpeg, png, svg, backgrounds.toml)" >&2
       return 1
       ;;
   esac
