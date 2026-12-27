@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="5120" height="1440" viewBox="0 0 5120 1440">
   <rect width="5120" height="1440" fill="black" />
-  <image xlink:href="0-dot-hands.webp" x="1446.1593554162937" width="2227.6812891674126" height="1440" />
+  <image xlink:href="0-dot-hands.webp" x="1280" width="2560" height="1440" />
   <defs>
     <clipPath id="outer-arms" clipPathUnits="userSpaceOnUse">
       <rect x="0" y="0" width="1450.1593554162937" height="1440" />
       <rect x="3669.8406445837063" y="0" width="1450.1593554162937" height="1440" />
     </clipPath>
   </defs>
-  <g clip-path="url(#outer-arms)" shape-rendering="geometricPrecision">
+  <g transform="translate(2560 720) scale(1.1491769547) translate(-2560 -720)" clip-path="url(#outer-arms)" shape-rendering="geometricPrecision">
     <circle cx="0.87377" cy="223.79928" r="3.90191" fill="#f7f7f7" />
     <circle cx="0.87377" cy="247.39104" r="4.23567" fill="#f7f7f7" />
     <circle cx="0.87377" cy="270.98280" r="4.11087" fill="#f7f7f7" />
