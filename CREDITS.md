@@ -6,11 +6,11 @@ The `giants/` wallpapers place archival portraits, toned and blended into aged p
 
 | Figure | Source portrait | Credit | License |
 | --- | --- | --- | --- |
-| Alan Turing | [Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg) (1951 Elliott & Fry portrait, NPG x82217) | Elliott & Fry, National Portrait Gallery | Public domain (UK Crown / expired) |
+| Alan Turing | [Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg) (1951 Elliott & Fry portrait, NPG x82217) | Elliott & Fry, National Portrait Gallery | Public domain (copyright expired) |
 | Claude Shannon | [C.E. Shannon. Tekniska museet 43069.jpg](https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069.jpg) | Bell Telephone Laboratories / Tekniska museet | Public domain |
 | John von Neumann | [HD.3F.191 (11239892036).jpg](https://commons.wikimedia.org/wiki/File:HD.3F.191_(11239892036).jpg) (Los Alamos National Laboratory portrait) | Los Alamos National Laboratory | Public domain |
 | Grace Hopper | [Commodore Grace M. Hopper, USN (covered).jpg](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg) | U.S. Navy / James S. Davis | Public domain |
-| John Backus | [John Backus at control panel at60-inch cyclotron.jpg](https://commons.wikimedia.org/wiki/File:John_Backus_at_control_panel_at60-inch_cyclotron.jpg) | Donald Cooksey, Lawrence Berkeley National Laboratory | Public domain |
+| Frances E. Allen | [Allen mg 2541-c.jpg](https://commons.wikimedia.org/wiki/File:Allen_mg_2541-c.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
 | John McCarthy | [John McCarthy Stanford.jpg](https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg) | null0 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | Edsger Dijkstra | [Edsger Dijkstra 1994.jpg](https://commons.wikimedia.org/wiki/File:Edsger_Dijkstra_1994.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | C. A. R. Hoare | [Sir Tony Hoare IMG 5102.jpg](https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5102.jpg) | Rama | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en) |
