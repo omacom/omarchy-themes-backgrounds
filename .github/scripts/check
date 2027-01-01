@@ -40,8 +40,12 @@ check_one() {
   fi
 
   local base=${f##*/}
+  if [[ $base == *@32x9.svg ]]; then
+    python3 .github/scripts/check-panorama.py "$f" "$MAX_EDGE" "${IDENTIFY[@]}"
+    return
+  fi
   if [[ $base != *.* ]]; then
-    echo "$f: missing file extension (allowed: webp, jpg, jpeg, png)" >&2
+    echo "$f: missing file extension (allowed: webp, jpg, jpeg, png, @32x9.svg)" >&2
     return 1
   fi
 
@@ -52,7 +56,7 @@ check_one() {
     jpg|jpeg) expected_fmt="JPEG" ;;
     png) expected_fmt="PNG" ;;
     *)
-      echo "$f: unsupported extension '.$ext' (allowed: webp, jpg, jpeg, png)" >&2
+      echo "$f: unsupported extension '.$ext' (allowed: webp, jpg, jpeg, png, @32x9.svg)" >&2
       return 1
       ;;
   esac
